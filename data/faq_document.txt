@@ -1,0 +1,374 @@
+HRCloud – Base de Conocimiento de Soporte al Cliente
+1. ¿Qué es HRCloud y para qué sirve?
+
+HRCloud es un software de gestión de recursos humanos en la nube (modelo SaaS) que ayuda a empresas a administrar datos de empleados, nóminas, asistencia, licencias, evaluaciones de desempeño y procesos de reclutamiento. Facilita automatizar tareas repetitivas de RRHH y agiliza la gestión integral del capital humano.
+
+2. ¿Cómo accedo a HRCloud por primera vez?
+
+Recibís un correo de invitación para activar tu cuenta.
+
+Ingresá al portal web con tu email y contraseña temporal.
+
+El sistema te pedirá que cambies la contraseña por razones de seguridad.
+
+El administrador puede pedirte verificar identidad o activar la autenticación de dos factores.
+
+3. ¿Cómo se realiza el onboarding de nuevos empleados en HRCloud?
+
+El proceso de onboarding digitaliza el alta de nuevo personal:
+
+Se cargan datos personales, CUIL, fecha de ingreso y legajo.
+
+El empleado firma digitalmente políticas internas y formulario de datos.
+
+Se asignan roles y permisos según su puesto.
+
+Se le envían recursos de bienvenida y tareas iniciales.
+Este flujo ayuda a que los nuevos colaboradores comiencen sin errores administrativos y con claridad de expectativas.
+
+4. ¿Qué funcionalidades principales ofrece HRCloud?
+
+HRCloud incluye:
+
+Administración de nóminas y liquidación salarial.
+
+Control de asistencia y tiempos.
+
+Gestión de licencias y vacaciones.
+
+Evaluaciones de desempeño.
+
+Reclutamiento y selección de candidatos.
+
+Reportes de RRHH y análisis de datos.
+
+Portal de autoconsulta para empleados.
+Todo en un único lugar para eliminar procesos manuales.
+
+5. ¿Cómo digitaliza HRCloud el registro de asistencia?
+
+Empleados marcan entrada/salida desde la web o app móvil. El sistema registra horarios, calcula jornadas, horas extra y diferencia entre entradas múltiples. La información se integra automáticamente con el módulo de nóminas para liquidaciones precisas.
+
+6. ¿Qué pasa si un empleado olvida marcar asistencia?
+
+HRCloud permite solicitar correcciones de asistencia, que se revisan por RRHH o supervisores antes de aprobarse para evitar errores en el cálculo de salarios o beneficios.
+
+7. ¿Cómo solicito y apruebo vacaciones o licencias?
+
+El empleado genera una solicitud desde su portal personal.
+
+Se notifica a su gerente para revisión.
+
+Recursos Humanos aprueba o rechaza según políticas internas.
+
+El sistema calcula días restantes y actualiza balances automáticamente.
+
+8. ¿Qué son las políticas de RRHH y por qué son importantes?
+
+Las políticas de recursos humanos son normas que guían la gestión de personal, desde reclutamiento hasta retiros, y aseguran procedimientos claros y uniformes. Establecen derechos, responsabilidades, conducta y procedimientos que toda persona debe conocer.
+
+9. ¿Dónde encuentro las políticas internas dentro de HRCloud?
+
+En la sección Documentación y Políticas, accessible desde el menú principal. Cada política está clasificada por tema (vacaciones, licencias, código de conducta, seguridad, compensaciones).
+
+10. ¿Qué tipos de contratos laborales soporta HRCloud?
+
+HRCloud permite registrar distintos tipos de contratos según legislación argentina como:
+
+Contratos a plazo fijo.
+
+Contratos por temporada.
+
+Contratos de prueba.
+
+Contratos indefinidos.
+Los datos del contrato quedan registrados en el módulo de legajo electrónico.
+
+11. ¿Cómo gestiona HRCloud los cambios de puesto o ascensos?
+
+Se registra el movimiento en el módulo de nóminas y legajos, se actualiza rol, salario y beneficios. Los cambios se reflejan automáticamente en reportes y derechos adquiridos del empleado.
+
+12. ¿Qué reportes puedo generar?
+
+Reportes típicos incluyen:
+
+Histórico de asistencia por empleado.
+
+Balance de licencias y vacaciones.
+
+Evolución salarial por período.
+
+Evaluaciones de desempeño.
+
+Indicadores por área o equipo.
+Estos informes sirven para auditorías internas o decisiones estratégicas.
+
+13. ¿Qué es la autogestión del empleado?
+
+Es el conjunto de acciones que permite al trabajador gestionar sus propios datos, solicitudes y consultas sin depender de RRHH directamente, reduciendo la carga de trabajo administrativo del departamento.
+
+14. ¿HRCloud cumple con la legislación argentina de trabajo?
+
+Sí. HRCloud está diseñado para facilitar cumplimiento de leyes laborales locales, registro de horas, cargas sociales y trámites que requieren normativas vigentes en Argentina.
+
+15. ¿Qué debo hacer si mi contraseña expira o la olvido?
+
+Usá la opción “Olvidé mi contraseña” para generar un link de recuperación en tu email registrado.
+
+16. ¿Qué datos personales se almacenan en HRCloud?
+
+Nombres, apellidos, CUIL, fechas de ingreso, información de contacto, legajo y registros de asistencia y desempeño. Todos los datos se tratan conforme a políticas de privacidad de datos personales.
+
+17. ¿Cómo configuro notificaciones para solicitudes de licencias?
+
+Desde Configuración → Notificaciones, podés activar o desactivar alertas por correo y dentro de la aplicación para distintos eventos.
+
+18. ¿Cómo agilizo el proceso de reclutamiento?
+
+HRCloud automatiza publicaciones de vacantes, recepción y filtrado de CVs, comunicación con candidatos y agendamiento de entrevistas, acelerando todo el flujo de selección de talento.
+
+19. ¿Qué es una base de conocimiento de políticas de RRHH?
+
+Es un repositorio central donde se almacenan todas las políticas y manuales, accesibles para empleados y managers desde un solo lugar para asegurar consistencia y transparencia de procesos.
+
+20. ¿Cómo se gestiona la seguridad de acceso?
+
+HRCloud emplea controles de acceso por roles, protocolos de encriptación y autenticación segura para proteger datos sensibles de empleados.
+
+21. ¿Qué debo hacer si encuentro un error en un reporte de nómina?
+
+Contactá con tu responsable de RRHH o soporte técnico interno para verificar datos y hacer ajustes, asegurando que el cambio se registre en sistema correctamente.
+
+22. ¿Cómo se eliminan permisos de un usuario que ya no trabaja en la empresa?
+
+RRHH o administradores deben desactivar el usuario desde Usuarios y Roles para rescindir accesos y proteger información interna.
+
+23. ¿Qué ocurre si la legislación laboral cambia?
+
+HRCloud actualiza automáticamente parámetros de cálculo y reglas de cumplimiento para reflejar las últimas normativas vigentes en Argentina.
+
+24. ¿Qué niveles de acceso existen en HRCloud?
+
+Los niveles típicos son:
+
+Empleado: acceso a sus datos y solicitudes personales.
+
+Supervisor/Manager: puede aprobar solicitudes de su equipo.
+
+RRHH/Admin: acceso completo para configurar políticas, reportes y datos.
+
+25. ¿Cómo gestiona HRCloud las licencias por maternidad y paternidad?
+
+HRCloud permite registrar y administrar licencias conforme a la Ley de Contrato de Trabajo (LCT) argentina. En el caso de maternidad, se contemplan los 90 días de licencia obligatoria (45 días antes y 45 después del parto, salvo opción de reducción del período prenatal). El sistema bloquea automáticamente el cómputo de asistencia durante el período de licencia y registra la suspensión de tareas.
+
+Para licencias por paternidad, el sistema contempla los días establecidos por normativa vigente o por convenios colectivos específicos. El módulo de licencias permite adjuntar documentación respaldatoria (certificados médicos o partidas de nacimiento) y registrar fechas exactas para auditoría.
+
+26. ¿Cómo se registran las licencias por enfermedad?
+
+El empleado puede cargar la solicitud de licencia médica desde su portal de autogestión, adjuntando certificado médico digital. El sistema notifica automáticamente al supervisor y al área de RRHH.
+
+HRCloud permite distinguir entre:
+
+Enfermedad inculpable.
+
+Accidente laboral.
+
+Licencia prolongada.
+
+Además, se puede configurar el sistema para que calcule los plazos máximos de conservación del empleo conforme a la antigüedad del trabajador, según la LCT.
+
+27. ¿Cómo calcula HRCloud las horas extras?
+
+El sistema registra la jornada laboral y detecta automáticamente horas que exceden el límite legal (8 horas diarias o 48 semanales en régimen general, salvo excepciones por convenio colectivo).
+
+Las horas extras pueden configurarse con recargos del 50% en días hábiles y 100% en días sábados después de las 13 hs, domingos o feriados, conforme a normativa argentina.
+
+El cálculo se integra directamente con el módulo de liquidación salarial.
+
+28. ¿Cómo se gestionan los feriados nacionales y días no laborables?
+
+HRCloud incluye un calendario configurable con los feriados nacionales establecidos por ley en Argentina. El administrador puede cargar días no laborables adicionales definidos por la empresa o por convenio colectivo.
+
+El sistema aplica automáticamente reglas diferenciadas para cálculo de asistencia, ausencias y pago doble en caso de prestación de servicios durante feriados.
+
+29. ¿Cómo funciona la liquidación salarial dentro de HRCloud?
+
+El módulo de nómina permite:
+
+Calcular salario básico.
+
+Aplicar adicionales (antigüedad, presentismo, bonos).
+
+Calcular descuentos legales (jubilación, obra social, sindicato).
+
+Emitir recibos digitales.
+
+El sistema permite parametrizar escalas salariales según convenio colectivo aplicable. Además, genera reportes exportables para integración con sistemas contables.
+
+30. ¿Cómo se gestionan las evaluaciones de desempeño?
+
+HRCloud permite configurar ciclos de evaluación anuales, semestrales o personalizados.
+
+El proceso incluye:
+
+Autoevaluación del empleado.
+
+Evaluación del supervisor.
+
+Feedback estructurado.
+
+Registro histórico.
+
+Las evaluaciones pueden vincularse con planes de desarrollo profesional y promociones internas.
+
+31. ¿Cómo se administran los legajos digitales?
+
+Cada empleado cuenta con un legajo electrónico que incluye:
+
+Datos personales.
+
+Historial contractual.
+
+Cambios salariales.
+
+Sanciones disciplinarias.
+
+Documentación firmada.
+
+El acceso está restringido por roles para garantizar confidencialidad.
+
+32. ¿Cómo se gestionan sanciones disciplinarias?
+
+RRHH puede registrar apercibimientos o sanciones formales dentro del legajo digital. El sistema permite adjuntar documentación y dejar constancia de notificación al empleado.
+
+Esto asegura trazabilidad y respaldo documental ante eventuales conflictos laborales.
+
+33. ¿HRCloud permite firma digital de documentos?
+
+Sí. El sistema soporta firma electrónica avanzada para contratos, reglamentos internos y recibos salariales digitales. Esto reduce el uso de papel y agiliza procesos administrativos.
+
+34. ¿Cómo protege HRCloud los datos personales de los empleados?
+
+HRCloud aplica principios de seguridad informática y confidencialidad alineados con la Ley de Protección de Datos Personales (Ley 25.326).
+
+Las medidas incluyen:
+
+Encriptación de datos en tránsito.
+
+Control de accesos basado en roles.
+
+Registro de logs de actividad.
+
+Políticas de backup y recuperación.
+
+35. ¿Qué sucede ante una baja laboral o desvinculación?
+
+Cuando un empleado es desvinculado:
+
+Se registra fecha de egreso.
+
+Se calculan liquidaciones finales.
+
+Se desactivan accesos al sistema.
+
+Se archiva el legajo.
+
+El sistema conserva registros históricos para auditoría y cumplimiento legal.
+
+36. ¿Cómo funciona el módulo de reclutamiento?
+
+El módulo de reclutamiento permite:
+
+Publicar vacantes.
+
+Recibir postulaciones.
+
+Clasificar candidatos.
+
+Programar entrevistas.
+
+Registrar evaluaciones.
+
+Toda la información queda centralizada y vinculada al proceso de contratación.
+
+37. ¿Se pueden integrar otros sistemas externos?
+
+HRCloud permite integraciones mediante API REST con:
+
+Sistemas contables.
+
+Plataformas de payroll.
+
+Herramientas de firma digital.
+
+Sistemas biométricos de control horario.
+
+Esto facilita automatización y sincronización de datos.
+
+38. ¿Cómo se gestionan los roles y permisos de usuarios?
+
+El administrador puede asignar distintos niveles de acceso:
+
+Solo lectura.
+
+Gestión parcial.
+
+Administración total.
+
+Cada acción relevante queda registrada en logs de auditoría.
+
+39. ¿Cómo funciona el sistema de reportes y analytics?
+
+HRCloud genera indicadores clave como:
+
+Tasa de rotación.
+
+Ausentismo.
+
+Costo laboral por área.
+
+Evolución salarial.
+
+Los datos pueden exportarse en formatos estándar para análisis adicional.
+
+40. ¿Cómo se gestionan las capacitaciones internas?
+
+El sistema permite registrar cursos realizados por empleados, certificaciones obtenidas y fechas de renovación. Esto facilita seguimiento del desarrollo profesional.
+
+41. ¿Qué ocurre si el sistema presenta una interrupción del servicio?
+
+HRCloud cuenta con infraestructura en la nube con alta disponibilidad y backups periódicos. Ante una interrupción, el equipo técnico activa protocolos de contingencia y recuperación.
+
+42. ¿Cómo se gestionan las auditorías internas?
+
+El sistema registra cada acción relevante (altas, modificaciones, bajas). Esto permite reconstruir historial completo en caso de inspecciones laborales o auditorías internas.
+
+43. ¿Cómo se administran convenios colectivos de trabajo?
+
+HRCloud permite configurar parámetros salariales y condiciones específicas según convenio colectivo aplicable a cada empleado.
+
+44. ¿Cómo se calculan indemnizaciones por despido?
+
+El sistema puede estimar indemnizaciones considerando:
+
+Antigüedad.
+
+Mejor remuneración mensual normal y habitual.
+
+Preaviso.
+
+Integración mes de despido.
+
+Estos cálculos sirven como estimación preliminar para RRHH.
+
+45. ¿Cómo se gestionan los beneficios corporativos?
+
+HRCloud permite registrar beneficios como:
+
+Medicina prepaga.
+
+Bonos.
+
+Días adicionales de licencia.
+
+Programas de bienestar.

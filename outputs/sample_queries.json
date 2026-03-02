@@ -1,0 +1,65 @@
+[
+  {
+    "user_question": "¿Cómo puedo restablecer mi contraseña?",
+    "system_answer": "Usá la opción “Olvidé mi contraseña” para generar un link de recuperación en tu email registrado [D1].",
+    "chunks_related": [
+      {
+        "chunk_id": 20,
+        "text": "Usá la opción “Olvidé mi contraseña” para generar un link de recuperación en tu email registrado.\n\n16. ¿Qué datos personales se almacenan en HRCloud?",
+        "distance": 0.5156163573265076
+      },
+      {
+        "chunk_id": 4,
+        "text": "2. ¿Cómo accedo a HRCloud por primera vez?\n\nRecibís un correo de invitación para activar tu cuenta.\n\nIngresá al portal web con tu email y contraseña temporal.\n\nEl sistema te pedirá que cambies la contraseña por razones de seguridad.",
+        "distance": 0.5887288451194763
+      },
+      {
+        "chunk_id": 19,
+        "text": "Sí. HRCloud está diseñado para facilitar cumplimiento de leyes laborales locales, registro de horas, cargas sociales y trámites que requieren normativas vigentes en Argentina.\n\n15. ¿Qué debo hacer si mi contraseña expira o la olvido?",
+        "distance": 0.6010857224464417
+      }
+    ]
+  },
+  {
+    "user_question": "¿Como me puedo pedir vacaciones?",
+    "system_answer": "Para solicitar vacaciones, el empleado debe generar una solicitud desde su portal personal. Luego, se notifica a su gerente para revisión, y Recursos Humanos aprueba o rechaza la solicitud según las políticas internas. El sistema también calcula los días restantes y actualiza los balances automáticamente [D2].",
+    "chunks_related": [
+      {
+        "chunk_id": 10,
+        "text": "6. ¿Qué pasa si un empleado olvida marcar asistencia?\n\nHRCloud permite solicitar correcciones de asistencia, que se revisan por RRHH o supervisores antes de aprobarse para evitar errores en el cálculo de salarios o beneficios.\n\n7. ¿Cómo solicito y apruebo vacaciones o licencias?",
+        "distance": 0.4966546297073364
+      },
+      {
+        "chunk_id": 11,
+        "text": "El empleado genera una solicitud desde su portal personal.\n\nSe notifica a su gerente para revisión.\n\nRecursos Humanos aprueba o rechaza según políticas internas.\n\nEl sistema calcula días restantes y actualiza balances automáticamente.\n\n8. ¿Qué son las políticas de RRHH y por qué son importantes?",
+        "distance": 0.580201268196106
+      },
+      {
+        "chunk_id": 17,
+        "text": "Balance de licencias y vacaciones.\n\nEvolución salarial por período.\n\nEvaluaciones de desempeño.\n\nIndicadores por área o equipo.\nEstos informes sirven para auditorías internas o decisiones estratégicas.\n\n13. ¿Qué es la autogestión del empleado?",
+        "distance": 0.6013294458389282
+      }
+    ]
+  },
+  {
+    "user_question": "¿Cómo se llaman el empleado de RRHH?",
+    "system_answer": "No tengo informacion sobre ese tema en mi base de conocimiento de HRCloud. Por favor consulta con el equipo de soporte.",
+    "chunks_related": [
+      {
+        "chunk_id": 29,
+        "text": "Supervisor/Manager: puede aprobar solicitudes de su equipo.\n\nRRHH/Admin: acceso completo para configurar políticas, reportes y datos.",
+        "distance": 0.406579852104187
+      },
+      {
+        "chunk_id": 27,
+        "text": "RRHH o administradores deben desactivar el usuario desde Usuarios y Roles para rescindir accesos y proteger información interna.\n\n23. ¿Qué ocurre si la legislación laboral cambia?",
+        "distance": 0.4174739718437195
+      },
+      {
+        "chunk_id": 8,
+        "text": "Reportes de RRHH y análisis de datos.\n\nPortal de autoconsulta para empleados.\nTodo en un único lugar para eliminar procesos manuales.\n\n5. ¿Cómo digitaliza HRCloud el registro de asistencia?",
+        "distance": 0.43313223123550415
+      }
+    ]
+  }
+]
